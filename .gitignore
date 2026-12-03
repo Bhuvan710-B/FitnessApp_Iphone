@@ -5,3 +5,23 @@
 
 # Supabase local development
 .supabase/
+
+# Build files
+.build/
+build/
+DerivedData/
+
+# macOS
+.DS_Store
+
+# Environment secrets
+.env
+.env.local
+.env.*.local
+
+# Xcode
+*.xcuserstate
+xcuserdata/
+
+# Swift
+.swiftpm/xcode/package.xcworkspace/
