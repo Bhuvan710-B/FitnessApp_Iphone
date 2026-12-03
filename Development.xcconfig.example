@@ -1,5 +1,0 @@
-// Development.xcconfig.example - Template for Supabase Configuration
-// Copy to Development.xcconfig and fill in your values
-
-SUPABASE_URL = https://YOUR_PROJECT_ID.supabase.co
-SUPABASE_ANON_KEY = YOUR_ANON_KEY_HERE

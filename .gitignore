@@ -30,3 +30,11 @@ xcuserdata/
 .serena/
 .build/
 .DS_Store
+# Files and folders hidden from GitHub
+project.yml
+generate_project.py
+Release.xcconfig.example
+Package.resolved
+FITNESS_APP_SETUP.md
+Development.xcconfig.example
+supabase/
