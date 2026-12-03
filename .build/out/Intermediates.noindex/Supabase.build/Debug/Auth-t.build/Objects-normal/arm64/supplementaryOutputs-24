@@ -1,0 +1,30 @@
+{
+  "/Users/bhuvanbhandari/Downloads/fitness/.build/checkouts/supabase-swift/Sources/Auth/AuthError.swift" : {
+    "const-values" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/Supabase.build/Debug/Auth-t.build/Objects-normal/arm64/AuthError.swiftconstvalues",
+    "dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/Supabase.build/Debug/Auth-t.build/Objects-normal/arm64/AuthError.d",
+    "diagnostics" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/Supabase.build/Debug/Auth-t.build/Objects-normal/arm64/AuthError.dia",
+    "object" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/Supabase.build/Debug/Auth-t.build/Objects-normal/arm64/AuthError.o",
+    "swift-dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/Supabase.build/Debug/Auth-t.build/Objects-normal/arm64/AuthError.swiftdeps"
+  },
+  "/Users/bhuvanbhandari/Downloads/fitness/.build/checkouts/supabase-swift/Sources/Auth/AuthMFA.swift" : {
+    "const-values" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/Supabase.build/Debug/Auth-t.build/Objects-normal/arm64/AuthMFA.swiftconstvalues",
+    "dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/Supabase.build/Debug/Auth-t.build/Objects-normal/arm64/AuthMFA.d",
+    "diagnostics" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/Supabase.build/Debug/Auth-t.build/Objects-normal/arm64/AuthMFA.dia",
+    "object" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/Supabase.build/Debug/Auth-t.build/Objects-normal/arm64/AuthMFA.o",
+    "swift-dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/Supabase.build/Debug/Auth-t.build/Objects-normal/arm64/AuthMFA.swiftdeps"
+  },
+  "/Users/bhuvanbhandari/Downloads/fitness/.build/checkouts/supabase-swift/Sources/Auth/AuthOAuthServer.swift" : {
+    "const-values" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/Supabase.build/Debug/Auth-t.build/Objects-normal/arm64/AuthOAuthServer.swiftconstvalues",
+    "dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/Supabase.build/Debug/Auth-t.build/Objects-normal/arm64/AuthOAuthServer.d",
+    "diagnostics" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/Supabase.build/Debug/Auth-t.build/Objects-normal/arm64/AuthOAuthServer.dia",
+    "object" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/Supabase.build/Debug/Auth-t.build/Objects-normal/arm64/AuthOAuthServer.o",
+    "swift-dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/Supabase.build/Debug/Auth-t.build/Objects-normal/arm64/AuthOAuthServer.swiftdeps"
+  },
+  "/Users/bhuvanbhandari/Downloads/fitness/.build/checkouts/supabase-swift/Sources/Auth/AuthStateChangeListener.swift" : {
+    "const-values" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/Supabase.build/Debug/Auth-t.build/Objects-normal/arm64/AuthStateChangeListener.swiftconstvalues",
+    "dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/Supabase.build/Debug/Auth-t.build/Objects-normal/arm64/AuthStateChangeListener.d",
+    "diagnostics" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/Supabase.build/Debug/Auth-t.build/Objects-normal/arm64/AuthStateChangeListener.dia",
+    "object" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/Supabase.build/Debug/Auth-t.build/Objects-normal/arm64/AuthStateChangeListener.o",
+    "swift-dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/Supabase.build/Debug/Auth-t.build/Objects-normal/arm64/AuthStateChangeListener.swiftdeps"
+  }
+}

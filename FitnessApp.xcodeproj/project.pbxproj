@@ -1,0 +1,710 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0336EDF0133FB2EE35D8C09F /* FitnessApp/Components/ActivityRingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A7B95EF999E7C179F432B48 /* FitnessApp/Components/ActivityRingsView.swift */; };
+		06054355DA443DA4C7C654AC /* FitnessWidgets/WaterActivityWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81DE0B9301F7FA4015C00CC /* FitnessWidgets/WaterActivityWidget.swift */; };
+		0B0166FE151A3AA95684B3D6 /* FitnessApp/Features/Hydration/HydrationTrackerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 213209B8D0B74589A41A2C1C /* FitnessApp/Features/Hydration/HydrationTrackerView.swift */; };
+		0B2B94120BD00E910C3D136E /* FitnessApp/Companion/EmberCompanionSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A021EAA48AAC62F82B2BE71 /* FitnessApp/Companion/EmberCompanionSheet.swift */; };
+		0CAB3D0AE481CCF5773669C4 /* FitnessApp/Components/ParticleBurstView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9BD938AE36EE49A88285E60 /* FitnessApp/Components/ParticleBurstView.swift */; };
+		0D3289EA8B9F61B652119E4D /* FitnessApp/Features/Nutrition/FuelAndStashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29A29A515DD33AA7C13D71D6 /* FitnessApp/Features/Nutrition/FuelAndStashView.swift */; };
+		0E30A11C15B5AC4A4C88B348 /* FitnessApp/Models/MuscleGroup.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6EA5E00D3CDD4D72435755D /* FitnessApp/Models/MuscleGroup.swift */; };
+		0E95E83EF902AF79BBDED216 /* FitnessApp/Features/Settings/AccountProfileSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D405D48538DC547BC962975 /* FitnessApp/Features/Settings/AccountProfileSheet.swift */; };
+		14EF3F5B357A35D32A92C0AE /* FitnessApp/Features/Workout/ActiveWorkoutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3207DE31D9F893925DB6365C /* FitnessApp/Features/Workout/ActiveWorkoutView.swift */; };
+		1526A733D0DB9E27739243ED /* FitnessApp/Models/ExerciseLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = A38E6A3AACF7F95BAF9B09BB /* FitnessApp/Models/ExerciseLog.swift */; };
+		16D477A877F99AAE73C5DBED /* FitnessApp/Ghost/GhostEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 437EAD066B24D6CFDA7915B6 /* FitnessApp/Ghost/GhostEngineTests.swift */; };
+		1841A1489C5308A59DF6AAD4 /* FitnessApp/Features/Workout/ExercisePickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F567C38F2574BDD8F70DBC0B /* FitnessApp/Features/Workout/ExercisePickerView.swift */; };
+		1C10525D9F78A40A5C97176A /* FitnessApp/Models/SharedActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3CB579798A32D7918840572 /* FitnessApp/Models/SharedActivityAttributes.swift */; };
+		1DA66DEB322090F430F4CBF5 /* FitnessApp/Companion/EmberModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95B30844C0E2599A86B52991 /* FitnessApp/Companion/EmberModel.swift */; };
+		208CD1BC4A33483F9EEF5342 /* FitnessApp/Auth/AuthProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0B0E8F8C1A2B3C4D5E6F7A8 /* FitnessApp/Auth/AuthProvider.swift */; };
+		215A2F98D1B4C4E3E2D34233 /* FitnessApp/Components/BackgroundGradientMesh.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB884DE8913222451DFAFA60 /* FitnessApp/Components/BackgroundGradientMesh.swift */; };
+		21F7863CEC3E339B1D69E9FE /* FitnessApp/Theme/Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = E63B9FB1E00BDF8593F1C63C /* FitnessApp/Theme/Theme.swift */; };
+		2D0EF0245AC2D635F17EFF52 /* FitnessApp/Components/LavaEffectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2B08B2F89750A421E09E1AD /* FitnessApp/Components/LavaEffectView.swift */; };
+		30DC3AE92EC5C3D4DD10EC5D /* FitnessWidgets/AppIntents/FitnessAppIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 051DB91894988D524E2860E1 /* FitnessWidgets/AppIntents/FitnessAppIntents.swift */; };
+		378575103786674D0B0465C8 /* FitnessWidgets.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 7A78D2F581C9E4C727F3F88A /* FitnessWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		3A5F05BD3B43F55E2C2CD058 /* FitnessApp/Features/Workout/WorkoutMotionComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3165B06165FC170D1CC6E1B7 /* FitnessApp/Features/Workout/WorkoutMotionComponents.swift */; };
+		3C4B3EAA3A3710E46D50EA23 /* FitnessApp/Companion/EmberView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38628D92DCDF9F4A5EC8C0EA /* FitnessApp/Companion/EmberView.swift */; };
+		3F1A4FAACC67BD09382617B1 /* FitnessApp/Models/SupplyItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5564ECB04545B3CC640A7321 /* FitnessApp/Models/SupplyItem.swift */; };
+		3FAC51873FF79430BE488D8A /* FitnessApp/Companion/PersonalityTone.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB8100B536303AA4CDB9ACD7 /* FitnessApp/Companion/PersonalityTone.swift */; };
+		4700273DA3B09B5BC4D64630 /* FitnessApp/Features/Workout/QuickLogWorkoutSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE850CFF38BC75476523F4B6 /* FitnessApp/Features/Workout/QuickLogWorkoutSheet.swift */; };
+		4A0B7B3997603163D007638A /* FitnessApp/Services/HydrationLearningService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBD180E43DC3EBCE05D99381 /* FitnessApp/Services/HydrationLearningService.swift */; };
+		4AB3C1DF67804507AEB41EF8 /* FitnessApp/Auth/AuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1C1D2E3F4A5B6C7D8E9F0A1 /* FitnessApp/Auth/AuthService.swift */; };
+		4CC8AAF5D640D6F03FC6747B /* FitnessApp/Features/Nutrition/WhatShouldIEatNowCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73D9FB392B22786668D60444 /* FitnessApp/Features/Nutrition/WhatShouldIEatNowCard.swift */; };
+		4FB7D8A355E21EFFF749B82E /* FitnessApp/Features/Muscles/MuscleExplorerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45A392A7731322DB3A9CFDC4 /* FitnessApp/Features/Muscles/MuscleExplorerView.swift */; };
+		50DC415A017AD7A37A9BFFFA /* FitnessApp/Features/Workout/WorkoutDetailEditSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 350E4D9B5BE72D84EFB24709 /* FitnessApp/Features/Workout/WorkoutDetailEditSheet.swift */; };
+		5114E3DF79F589C1171625BA /* FitnessApp/Features/Muscles/BodyMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74A8277FC6CADE8A9AC683FC /* FitnessApp/Features/Muscles/BodyMapView.swift */; };
+		548F813E2A6EF1E1145578D4 /* FitnessApp/Features/Voice/VoiceHelpSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E62BB6E1639103794879125 /* FitnessApp/Features/Voice/VoiceHelpSheet.swift */; };
+		54F83A3E31CAAA486C64194F /* FitnessApp/Models/SharedActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3CB579798A32D7918840572 /* FitnessApp/Models/SharedActivityAttributes.swift */; };
+		577B10D7DBFD267CF50D8D67 /* FitnessApp/Services/PantryNLPParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = F966CC13C27FACFAF306FBA9 /* FitnessApp/Services/PantryNLPParser.swift */; };
+		57835B455ECD88FF35B26270 /* FitnessApp/Ghost/GhostEmberView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88445704F4854842497A35F7 /* FitnessApp/Ghost/GhostEmberView.swift */; };
+		598879FC55CDEFE7E5E6C475 /* FitnessApp/App/MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 316CD09E7DBD988C8BD1A678 /* FitnessApp/App/MainTabView.swift */; };
+		59E2CE6A2F101E7596E3C66F /* FitnessApp/Features/Muscles/MuscleRecommendationEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE20A218859C4BACD55B5DF3 /* FitnessApp/Features/Muscles/MuscleRecommendationEngine.swift */; };
+		5C9175CB6CDA01807E383736 /* FitnessApp/Features/Supplies/PantryShoppingListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD51E106B9401AE03D3CD5A0 /* FitnessApp/Features/Supplies/PantryShoppingListView.swift */; };
+		6101023F0F2132090FEF76FB /* FitnessApp/Models/WorkoutSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5D786BBEB1E9E6B2B83F69F /* FitnessApp/Models/WorkoutSession.swift */; };
+		64D6899B3D1EB24A8805DA62 /* FitnessWidgets/QuickLogWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = A02975BEB1E7A42941CBE36E /* FitnessWidgets/QuickLogWidget.swift */; };
+		6623D5ACDB214C7A49CF2B9A /* FitnessApp/Companion/EmberWeeklyFeelingCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 430D4C14E0161FC95E6CC44E /* FitnessApp/Companion/EmberWeeklyFeelingCard.swift */; };
+		6748989862D9093D80EE0083 /* FitnessApp/Services/VoiceCommandParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 426D3589D734E281BF5CD344 /* FitnessApp/Services/VoiceCommandParser.swift */; };
+		686E0FE2260A1BB63B79B7C4 /* FitnessApp/Services/PantryChefService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 080F10342D17E7FE5D93B5CF /* FitnessApp/Services/PantryChefService.swift */; };
+		69D2E3826757D15E618ADA0A /* FitnessApp/Models/CoreModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E01C2EF79346D792FADC763 /* FitnessApp/Models/CoreModels.swift */; };
+		70CF64DC1194106D37DED7AB /* FitnessApp/Ghost/GhostTrendCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC19435A407A253C388755BF /* FitnessApp/Ghost/GhostTrendCardView.swift */; };
+		710AE537F292A41BC97DCB91 /* FitnessApp/Services/HydrationSyncService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BCFD249ECB017CB20DC2830 /* FitnessApp/Services/HydrationSyncService.swift */; };
+		71345AB5EC084C5EB66F180A /* FitnessApp/Auth/SupabaseAuthProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3E4F5A6B7C8D9E0F1A2B3C4 /* FitnessApp/Auth/SupabaseAuthProvider.swift */; };
+		7140BCF6A3B64460EDA82B58 /* FitnessApp/Services/VoiceLoggingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12222B1343FEAA8E767351E9 /* FitnessApp/Services/VoiceLoggingService.swift */; };
+		78EF47A2337E4E493BC56EE8 /* FitnessApp/Components/EnergyOrbView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95A3714687AB40FD3D29667B /* FitnessApp/Components/EnergyOrbView.swift */; };
+		7EE5E8189265A2CFBDA0F8A7 /* FitnessApp/Features/Dashboard/TodayTimelineFeed.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE608321D1555F055FB3D6EF /* FitnessApp/Features/Dashboard/TodayTimelineFeed.swift */; };
+		7FBA39B7758989F59A1D01E2 /* FitnessApp/Companion/EmberLabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B05797126E38D22E1D73AAF /* FitnessApp/Companion/EmberLabView.swift */; };
+		864F5938DD71CC7D4D881295 /* FitnessApp/Services/MotionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCD1DDBE0204710D11AE96F3 /* FitnessApp/Services/MotionManager.swift */; };
+		901F04E7304A1550F7D04D23 /* FitnessApp/Services/NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = D90E7F168962F9BA0546D270 /* FitnessApp/Services/NotificationManager.swift */; };
+		95F893ABF8DE2704294E63B9 /* FitnessApp/Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9788A1872451B15183194D45 /* FitnessApp/Assets.xcassets */; };
+		9998ADAD3418272861141304 /* FitnessApp/Features/Settings/WhatTheAppStoresView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE22A69464A8978BF07D5084 /* FitnessApp/Features/Settings/WhatTheAppStoresView.swift */; };
+		99C1599098370697D3AA8A7F /* FitnessWidgets/FitnessWidgetsBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30355F578535437FD0DCC3AB /* FitnessWidgets/FitnessWidgetsBundle.swift */; };
+		9C441FCEBDB90E9D2D0EEA5A /* FitnessApp/Features/Workout/SetRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 969A4AAE8C5C8C5085ACB692 /* FitnessApp/Features/Workout/SetRowView.swift */; };
+		9EBEDF77335CC2A2CC8AB877 /* FitnessApp/Services/HapticFeedbackManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 376937CACD1385F7289BFB1C /* FitnessApp/Services/HapticFeedbackManager.swift */; };
+		9ECB8E09D573C00A133E56C5 /* FitnessApp/Features/Supplies/SuppliesDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46B63194BB9192E73D1039DE /* FitnessApp/Features/Supplies/SuppliesDashboardView.swift */; };
+		9FC86EE7B4E6DEE7C71021FF /* FitnessApp/Features/Hydration/TiltResponsiveWaterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDFE60C29279DD5C7157AAD7 /* FitnessApp/Features/Hydration/TiltResponsiveWaterView.swift */; };
+		A03ABCDC07437221EB2A9A22 /* FitnessApp/Features/Dashboard/DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 447EE0DF258CB32CA03C0606 /* FitnessApp/Features/Dashboard/DashboardView.swift */; };
+		ADFB77DFC495309F82039300 /* FitnessApp/Features/Supplies/PantryItemRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC307D2AB347212FB0B83DBF /* FitnessApp/Features/Supplies/PantryItemRowView.swift */; };
+		AFF6763B32A73783DC549B2F /* FitnessApp/Features/Muscles/MuscleDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F66FBCFEB1B1E200114EF034 /* FitnessApp/Features/Muscles/MuscleDetailView.swift */; };
+		B40D409B3A8240E1AD204908 /* FitnessApp/Features/Settings/DeveloperDebugView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 466206DDF5EAFA62C5265F01 /* FitnessApp/Features/Settings/DeveloperDebugView.swift */; };
+		B8A84586DF2118186F2F0C70 /* FitnessApp/Features/Voice/VoiceLoggingSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55FB1BEE590858299D084BB8 /* FitnessApp/Features/Voice/VoiceLoggingSheet.swift */; };
+		BA2D47A6F45470BE00A161DD /* FitnessApp/Features/Workout/WorkoutListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8C904D07C16E79502931F7E /* FitnessApp/Features/Workout/WorkoutListView.swift */; };
+		BD3451133F5B7C61EB77DB4A /* FitnessApp/Ghost/GhostRaceBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CD6472160FF59F95D4EAA5D /* FitnessApp/Ghost/GhostRaceBarView.swift */; };
+		C09D5F78ECB79C3C5F5DEDA2 /* FitnessApp/Features/Settings/OnboardingAndSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9D712A0DA112632DA88F875 /* FitnessApp/Features/Settings/OnboardingAndSettingsView.swift */; };
+		C0CBDFAE932FC1C78D224D48 /* FitnessApp/Services/ActivityCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78FC08D05D3239CAAAAC7E84 /* FitnessApp/Services/ActivityCoordinator.swift */; };
+		C24C90631FF13FF36E002766 /* FitnessApp/Components/LiquidWaveCanvas.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38623A51EA12377B381C3911 /* FitnessApp/Components/LiquidWaveCanvas.swift */; };
+		C50D9C9A8C1AEEA2759386B0 /* FitnessApp/Features/Supplies/AddPantryItemSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0AD20868D6C4B9C9D937AE8 /* FitnessApp/Features/Supplies/AddPantryItemSheet.swift */; };
+		C65AC357DA68937CCC3D3435 /* FitnessApp/Features/Workout/StartLiveWorkoutSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89FD422B692D86CB0A5F4321 /* FitnessApp/Features/Workout/StartLiveWorkoutSheet.swift */; };
+		C786AE582D9CB336E87E8409 /* FitnessWidgets/Views/LavaWaveIslandView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E3D547579C9E10CA2BF968A /* FitnessWidgets/Views/LavaWaveIslandView.swift */; };
+		C7C9F18D05E025A9247852EC /* FitnessWidgets/AppIntents/FitnessAppIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 051DB91894988D524E2860E1 /* FitnessWidgets/AppIntents/FitnessAppIntents.swift */; };
+		CA21E2167DEADECBAAD8EDDC /* FitnessApp/Models/UserProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB7B288308B384AF51A0ABF7 /* FitnessApp/Models/UserProfile.swift */; };
+		CF9F3B15A2612ECADC7DD7AE /* FitnessApp/Models/ExerciseCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = E925344EF49E2F679F1E5C70 /* FitnessApp/Models/ExerciseCatalog.swift */; };
+		D1304EDBCE604228B51B4804 /* FitnessApp/Sync/SyncModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4A5B6C7D8E9F0A1B2C3D4E5 /* FitnessApp/Sync/SyncModels.swift */; };
+		D283696776AF4908C0C21CDB /* FitnessApp/Features/Nutrition/NutritionDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67EF75775BDA5D4799FB485F /* FitnessApp/Features/Nutrition/NutritionDashboardView.swift */; };
+		D386C64C9CCB9131DAD60C52 /* FitnessApp/Ghost/GhostModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52C43963D3757626E5F83E38 /* FitnessApp/Ghost/GhostModels.swift */; };
+		D4EC8AAC461C536830AC2755 /* FitnessApp/Components/FloatingTabBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = D074ED5E257AEFCDD4C06CB5 /* FitnessApp/Components/FloatingTabBar.swift */; };
+		E19E5CA2E9A29102A36ACA00 /* FitnessApp/Features/Nutrition/EditMealSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E93EACB7FA9F4C870FB86E /* FitnessApp/Features/Nutrition/EditMealSheet.swift */; };
+		E45BFDEC375F471789BE774B /* FitnessApp/Auth/AuthViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2D3E4F5A6B7C8D9E0F1A2B3 /* FitnessApp/Auth/AuthViews.swift */; };
+		EBA2F3BBBE1793D24185B477 /* FitnessWidgets/WorkoutActivityWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 737DA5EF355C122AC1993D6C /* FitnessWidgets/WorkoutActivityWidget.swift */; };
+		EFCB24119CC04D259FE39D09 /* FitnessApp/Sync/SyncService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5B6C7D8E9F0A1B2C3D4E5F6 /* FitnessApp/Sync/SyncService.swift */; };
+		F06E15F18FF1D817C57C1583 /* FitnessApp/Components/GlassCardModifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E6D9E320F5E4902DB810DF5 /* FitnessApp/Components/GlassCardModifier.swift */; };
+		F09E8B1EAEF5889607FD4E41 /* FitnessApp/Ghost/GhostEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA3BA3EFBFB9775F12EC3507 /* FitnessApp/Ghost/GhostEngine.swift */; };
+		F28316151AF509CB4898567F /* FitnessApp/Features/Nutrition/AddMealSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B2F3ADCE9CDBB2F7F2FF3B5 /* FitnessApp/Features/Nutrition/AddMealSheet.swift */; };
+		F308DA5D2534D317EFC3C91E /* FitnessApp/Features/Nutrition/NutritionAnimatedViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25B49508E23E5950C00F728D /* FitnessApp/Features/Nutrition/NutritionAnimatedViews.swift */; };
+		F53CAA0A67BB9831B8FCF6F0 /* FitnessApp/Features/Workout/PlateHelperSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC65C0613015067BEF91F1E6 /* FitnessApp/Features/Workout/PlateHelperSheet.swift */; };
+		F6163DC1040A7385FE846C57 /* FitnessApp/Features/Hydration/FullBodyHydrationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28B972598EAE6F4F7C586BFD /* FitnessApp/Features/Hydration/FullBodyHydrationView.swift */; };
+		F9B0B6EFD21EB7E0964A5DDF /* FitnessApp/Companion/EmberIslandShowcaseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D833300A37CD62EA079D051 /* FitnessApp/Companion/EmberIslandShowcaseView.swift */; };
+		FAF8623A8B7CF323E230AAED /* FitnessApp/Companion/EmberReactionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77487D0A2B045F536B86616C /* FitnessApp/Companion/EmberReactionService.swift */; };
+		FE36499BF47DDDCC661138C2 /* FitnessApp/App/FitnessApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4058AA6C05DC82592DF9B3CC /* FitnessApp/App/FitnessApp.swift */; };
+		FE9074BEC80F186612C993C9 /* FitnessApp/Services/AppFeedbackService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80479C479F7A5B19032FFE02 /* FitnessApp/Services/AppFeedbackService.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		EAC7B1D8DB66779087C587D3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1781F676DEDF5767F3243DB0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0A524F90C7CF79097A3AA82A;
+			remoteInfo = FitnessWidgets;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		98F021D86614739C2655213A /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				378575103786674D0B0465C8 /* FitnessWidgets.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		051DB91894988D524E2860E1 /* FitnessWidgets/AppIntents/FitnessAppIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessWidgets/AppIntents/FitnessAppIntents.swift; sourceTree = "<group>"; };
+		080F10342D17E7FE5D93B5CF /* FitnessApp/Services/PantryChefService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Services/PantryChefService.swift; sourceTree = "<group>"; };
+		0B05797126E38D22E1D73AAF /* FitnessApp/Companion/EmberLabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Companion/EmberLabView.swift; sourceTree = "<group>"; };
+		12222B1343FEAA8E767351E9 /* FitnessApp/Services/VoiceLoggingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Services/VoiceLoggingService.swift; sourceTree = "<group>"; };
+		1A021EAA48AAC62F82B2BE71 /* FitnessApp/Companion/EmberCompanionSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Companion/EmberCompanionSheet.swift; sourceTree = "<group>"; };
+		1D405D48538DC547BC962975 /* FitnessApp/Features/Settings/AccountProfileSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Features/Settings/AccountProfileSheet.swift; sourceTree = "<group>"; };
+		1E01C2EF79346D792FADC763 /* FitnessApp/Models/CoreModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Models/CoreModels.swift; sourceTree = "<group>"; };
+		213209B8D0B74589A41A2C1C /* FitnessApp/Features/Hydration/HydrationTrackerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Features/Hydration/HydrationTrackerView.swift; sourceTree = "<group>"; };
+		25B49508E23E5950C00F728D /* FitnessApp/Features/Nutrition/NutritionAnimatedViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Features/Nutrition/NutritionAnimatedViews.swift; sourceTree = "<group>"; };
+		28B972598EAE6F4F7C586BFD /* FitnessApp/Features/Hydration/FullBodyHydrationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Features/Hydration/FullBodyHydrationView.swift; sourceTree = "<group>"; };
+		29A29A515DD33AA7C13D71D6 /* FitnessApp/Features/Nutrition/FuelAndStashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Features/Nutrition/FuelAndStashView.swift; sourceTree = "<group>"; };
+		30355F578535437FD0DCC3AB /* FitnessWidgets/FitnessWidgetsBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessWidgets/FitnessWidgetsBundle.swift; sourceTree = "<group>"; };
+		3165B06165FC170D1CC6E1B7 /* FitnessApp/Features/Workout/WorkoutMotionComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Features/Workout/WorkoutMotionComponents.swift; sourceTree = "<group>"; };
+		316CD09E7DBD988C8BD1A678 /* FitnessApp/App/MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/App/MainTabView.swift; sourceTree = "<group>"; };
+		3207DE31D9F893925DB6365C /* FitnessApp/Features/Workout/ActiveWorkoutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Features/Workout/ActiveWorkoutView.swift; sourceTree = "<group>"; };
+		350E4D9B5BE72D84EFB24709 /* FitnessApp/Features/Workout/WorkoutDetailEditSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Features/Workout/WorkoutDetailEditSheet.swift; sourceTree = "<group>"; };
+		376937CACD1385F7289BFB1C /* FitnessApp/Services/HapticFeedbackManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Services/HapticFeedbackManager.swift; sourceTree = "<group>"; };
+		38623A51EA12377B381C3911 /* FitnessApp/Components/LiquidWaveCanvas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Components/LiquidWaveCanvas.swift; sourceTree = "<group>"; };
+		38628D92DCDF9F4A5EC8C0EA /* FitnessApp/Companion/EmberView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Companion/EmberView.swift; sourceTree = "<group>"; };
+		3B2F3ADCE9CDBB2F7F2FF3B5 /* FitnessApp/Features/Nutrition/AddMealSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Features/Nutrition/AddMealSheet.swift; sourceTree = "<group>"; };
+		4058AA6C05DC82592DF9B3CC /* FitnessApp/App/FitnessApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/App/FitnessApp.swift; sourceTree = "<group>"; };
+		426D3589D734E281BF5CD344 /* FitnessApp/Services/VoiceCommandParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Services/VoiceCommandParser.swift; sourceTree = "<group>"; };
+		430D4C14E0161FC95E6CC44E /* FitnessApp/Companion/EmberWeeklyFeelingCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Companion/EmberWeeklyFeelingCard.swift; sourceTree = "<group>"; };
+		437EAD066B24D6CFDA7915B6 /* FitnessApp/Ghost/GhostEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Ghost/GhostEngineTests.swift; sourceTree = "<group>"; };
+		447EE0DF258CB32CA03C0606 /* FitnessApp/Features/Dashboard/DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Features/Dashboard/DashboardView.swift; sourceTree = "<group>"; };
+		45A392A7731322DB3A9CFDC4 /* FitnessApp/Features/Muscles/MuscleExplorerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Features/Muscles/MuscleExplorerView.swift; sourceTree = "<group>"; };
+		466206DDF5EAFA62C5265F01 /* FitnessApp/Features/Settings/DeveloperDebugView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Features/Settings/DeveloperDebugView.swift; sourceTree = "<group>"; };
+		46B63194BB9192E73D1039DE /* FitnessApp/Features/Supplies/SuppliesDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Features/Supplies/SuppliesDashboardView.swift; sourceTree = "<group>"; };
+		5141EFFF35ACD6C51F274E4D /* FitnessApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FitnessApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		52C43963D3757626E5F83E38 /* FitnessApp/Ghost/GhostModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Ghost/GhostModels.swift; sourceTree = "<group>"; };
+		5564ECB04545B3CC640A7321 /* FitnessApp/Models/SupplyItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Models/SupplyItem.swift; sourceTree = "<group>"; };
+		55FB1BEE590858299D084BB8 /* FitnessApp/Features/Voice/VoiceLoggingSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Features/Voice/VoiceLoggingSheet.swift; sourceTree = "<group>"; };
+		5BCFD249ECB017CB20DC2830 /* FitnessApp/Services/HydrationSyncService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Services/HydrationSyncService.swift; sourceTree = "<group>"; };
+		5D833300A37CD62EA079D051 /* FitnessApp/Companion/EmberIslandShowcaseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Companion/EmberIslandShowcaseView.swift; sourceTree = "<group>"; };
+		5E3D547579C9E10CA2BF968A /* FitnessWidgets/Views/LavaWaveIslandView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessWidgets/Views/LavaWaveIslandView.swift; sourceTree = "<group>"; };
+		67EF75775BDA5D4799FB485F /* FitnessApp/Features/Nutrition/NutritionDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Features/Nutrition/NutritionDashboardView.swift; sourceTree = "<group>"; };
+		70E93EACB7FA9F4C870FB86E /* FitnessApp/Features/Nutrition/EditMealSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Features/Nutrition/EditMealSheet.swift; sourceTree = "<group>"; };
+		737DA5EF355C122AC1993D6C /* FitnessWidgets/WorkoutActivityWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessWidgets/WorkoutActivityWidget.swift; sourceTree = "<group>"; };
+		73D9FB392B22786668D60444 /* FitnessApp/Features/Nutrition/WhatShouldIEatNowCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Features/Nutrition/WhatShouldIEatNowCard.swift; sourceTree = "<group>"; };
+		74A8277FC6CADE8A9AC683FC /* FitnessApp/Features/Muscles/BodyMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Features/Muscles/BodyMapView.swift; sourceTree = "<group>"; };
+		77487D0A2B045F536B86616C /* FitnessApp/Companion/EmberReactionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Companion/EmberReactionService.swift; sourceTree = "<group>"; };
+		78FC08D05D3239CAAAAC7E84 /* FitnessApp/Services/ActivityCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Services/ActivityCoordinator.swift; sourceTree = "<group>"; };
+		7A78D2F581C9E4C727F3F88A /* FitnessWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = FitnessWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		7E62BB6E1639103794879125 /* FitnessApp/Features/Voice/VoiceHelpSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Features/Voice/VoiceHelpSheet.swift; sourceTree = "<group>"; };
+		80479C479F7A5B19032FFE02 /* FitnessApp/Services/AppFeedbackService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Services/AppFeedbackService.swift; sourceTree = "<group>"; };
+		88445704F4854842497A35F7 /* FitnessApp/Ghost/GhostEmberView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Ghost/GhostEmberView.swift; sourceTree = "<group>"; };
+		89FD422B692D86CB0A5F4321 /* FitnessApp/Features/Workout/StartLiveWorkoutSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Features/Workout/StartLiveWorkoutSheet.swift; sourceTree = "<group>"; };
+		95A3714687AB40FD3D29667B /* FitnessApp/Components/EnergyOrbView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Components/EnergyOrbView.swift; sourceTree = "<group>"; };
+		95B30844C0E2599A86B52991 /* FitnessApp/Companion/EmberModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Companion/EmberModel.swift; sourceTree = "<group>"; };
+		969A4AAE8C5C8C5085ACB692 /* FitnessApp/Features/Workout/SetRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Features/Workout/SetRowView.swift; sourceTree = "<group>"; };
+		9788A1872451B15183194D45 /* FitnessApp/Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = FitnessApp/Assets.xcassets; sourceTree = "<group>"; };
+		9A7B95EF999E7C179F432B48 /* FitnessApp/Components/ActivityRingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Components/ActivityRingsView.swift; sourceTree = "<group>"; };
+		9CD6472160FF59F95D4EAA5D /* FitnessApp/Ghost/GhostRaceBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Ghost/GhostRaceBarView.swift; sourceTree = "<group>"; };
+		9E6D9E320F5E4902DB810DF5 /* FitnessApp/Components/GlassCardModifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Components/GlassCardModifier.swift; sourceTree = "<group>"; };
+		A02975BEB1E7A42941CBE36E /* FitnessWidgets/QuickLogWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessWidgets/QuickLogWidget.swift; sourceTree = "<group>"; };
+		A38E6A3AACF7F95BAF9B09BB /* FitnessApp/Models/ExerciseLog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Models/ExerciseLog.swift; sourceTree = "<group>"; };
+		A6EA5E00D3CDD4D72435755D /* FitnessApp/Models/MuscleGroup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Models/MuscleGroup.swift; sourceTree = "<group>"; };
+		AA3BA3EFBFB9775F12EC3507 /* FitnessApp/Ghost/GhostEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Ghost/GhostEngine.swift; sourceTree = "<group>"; };
+		AB7B288308B384AF51A0ABF7 /* FitnessApp/Models/UserProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Models/UserProfile.swift; sourceTree = "<group>"; };
+		AC307D2AB347212FB0B83DBF /* FitnessApp/Features/Supplies/PantryItemRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Features/Supplies/PantryItemRowView.swift; sourceTree = "<group>"; };
+		AC65C0613015067BEF91F1E6 /* FitnessApp/Features/Workout/PlateHelperSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Features/Workout/PlateHelperSheet.swift; sourceTree = "<group>"; };
+		B8C904D07C16E79502931F7E /* FitnessApp/Features/Workout/WorkoutListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Features/Workout/WorkoutListView.swift; sourceTree = "<group>"; };
+		BBD180E43DC3EBCE05D99381 /* FitnessApp/Services/HydrationLearningService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Services/HydrationLearningService.swift; sourceTree = "<group>"; };
+		BCD1DDBE0204710D11AE96F3 /* FitnessApp/Services/MotionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Services/MotionManager.swift; sourceTree = "<group>"; };
+		BD51E106B9401AE03D3CD5A0 /* FitnessApp/Features/Supplies/PantryShoppingListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Features/Supplies/PantryShoppingListView.swift; sourceTree = "<group>"; };
+		BDFE60C29279DD5C7157AAD7 /* FitnessApp/Features/Hydration/TiltResponsiveWaterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Features/Hydration/TiltResponsiveWaterView.swift; sourceTree = "<group>"; };
+		BE22A69464A8978BF07D5084 /* FitnessApp/Features/Settings/WhatTheAppStoresView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Features/Settings/WhatTheAppStoresView.swift; sourceTree = "<group>"; };
+		C9D712A0DA112632DA88F875 /* FitnessApp/Features/Settings/OnboardingAndSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Features/Settings/OnboardingAndSettingsView.swift; sourceTree = "<group>"; };
+		CE20A218859C4BACD55B5DF3 /* FitnessApp/Features/Muscles/MuscleRecommendationEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Features/Muscles/MuscleRecommendationEngine.swift; sourceTree = "<group>"; };
+		CE608321D1555F055FB3D6EF /* FitnessApp/Features/Dashboard/TodayTimelineFeed.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Features/Dashboard/TodayTimelineFeed.swift; sourceTree = "<group>"; };
+		D074ED5E257AEFCDD4C06CB5 /* FitnessApp/Components/FloatingTabBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Components/FloatingTabBar.swift; sourceTree = "<group>"; };
+		D5D786BBEB1E9E6B2B83F69F /* FitnessApp/Models/WorkoutSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Models/WorkoutSession.swift; sourceTree = "<group>"; };
+		D90E7F168962F9BA0546D270 /* FitnessApp/Services/NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Services/NotificationManager.swift; sourceTree = "<group>"; };
+		D9BD938AE36EE49A88285E60 /* FitnessApp/Components/ParticleBurstView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Components/ParticleBurstView.swift; sourceTree = "<group>"; };
+		E2B08B2F89750A421E09E1AD /* FitnessApp/Components/LavaEffectView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Components/LavaEffectView.swift; sourceTree = "<group>"; };
+		E63B9FB1E00BDF8593F1C63C /* FitnessApp/Theme/Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Theme/Theme.swift; sourceTree = "<group>"; };
+		E81DE0B9301F7FA4015C00CC /* FitnessWidgets/WaterActivityWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessWidgets/WaterActivityWidget.swift; sourceTree = "<group>"; };
+		E925344EF49E2F679F1E5C70 /* FitnessApp/Models/ExerciseCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Models/ExerciseCatalog.swift; sourceTree = "<group>"; };
+		F0AD20868D6C4B9C9D937AE8 /* FitnessApp/Features/Supplies/AddPantryItemSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Features/Supplies/AddPantryItemSheet.swift; sourceTree = "<group>"; };
+		F0B0E8F8C1A2B3C4D5E6F7A8 /* FitnessApp/Auth/AuthProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Auth/AuthProvider.swift; sourceTree = "<group>"; };
+		F1C1D2E3F4A5B6C7D8E9F0A1 /* FitnessApp/Auth/AuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Auth/AuthService.swift; sourceTree = "<group>"; };
+		F2D3E4F5A6B7C8D9E0F1A2B3 /* FitnessApp/Auth/AuthViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Auth/AuthViews.swift; sourceTree = "<group>"; };
+		F3CB579798A32D7918840572 /* FitnessApp/Models/SharedActivityAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Models/SharedActivityAttributes.swift; sourceTree = "<group>"; };
+		F3E4F5A6B7C8D9E0F1A2B3C4 /* FitnessApp/Auth/SupabaseAuthProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Auth/SupabaseAuthProvider.swift; sourceTree = "<group>"; };
+		F4A5B6C7D8E9F0A1B2C3D4E5 /* FitnessApp/Sync/SyncModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Sync/SyncModels.swift; sourceTree = "<group>"; };
+		F567C38F2574BDD8F70DBC0B /* FitnessApp/Features/Workout/ExercisePickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Features/Workout/ExercisePickerView.swift; sourceTree = "<group>"; };
+		F5B6C7D8E9F0A1B2C3D4E5F6 /* FitnessApp/Sync/SyncService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Sync/SyncService.swift; sourceTree = "<group>"; };
+		F66FBCFEB1B1E200114EF034 /* FitnessApp/Features/Muscles/MuscleDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Features/Muscles/MuscleDetailView.swift; sourceTree = "<group>"; };
+		F966CC13C27FACFAF306FBA9 /* FitnessApp/Services/PantryNLPParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Services/PantryNLPParser.swift; sourceTree = "<group>"; };
+		FB8100B536303AA4CDB9ACD7 /* FitnessApp/Companion/PersonalityTone.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Companion/PersonalityTone.swift; sourceTree = "<group>"; };
+		FB884DE8913222451DFAFA60 /* FitnessApp/Components/BackgroundGradientMesh.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Components/BackgroundGradientMesh.swift; sourceTree = "<group>"; };
+		FC19435A407A253C388755BF /* FitnessApp/Ghost/GhostTrendCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Ghost/GhostTrendCardView.swift; sourceTree = "<group>"; };
+		FE850CFF38BC75476523F4B6 /* FitnessApp/Features/Workout/QuickLogWorkoutSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessApp/Features/Workout/QuickLogWorkoutSheet.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0A85897F1A32FE9B91C081CD = {
+			isa = PBXGroup;
+			children = (
+				4058AA6C05DC82592DF9B3CC /* FitnessApp/App/FitnessApp.swift */,
+				316CD09E7DBD988C8BD1A678 /* FitnessApp/App/MainTabView.swift */,
+				1A021EAA48AAC62F82B2BE71 /* FitnessApp/Companion/EmberCompanionSheet.swift */,
+				5D833300A37CD62EA079D051 /* FitnessApp/Companion/EmberIslandShowcaseView.swift */,
+				0B05797126E38D22E1D73AAF /* FitnessApp/Companion/EmberLabView.swift */,
+				95B30844C0E2599A86B52991 /* FitnessApp/Companion/EmberModel.swift */,
+				77487D0A2B045F536B86616C /* FitnessApp/Companion/EmberReactionService.swift */,
+				38628D92DCDF9F4A5EC8C0EA /* FitnessApp/Companion/EmberView.swift */,
+				430D4C14E0161FC95E6CC44E /* FitnessApp/Companion/EmberWeeklyFeelingCard.swift */,
+				FB8100B536303AA4CDB9ACD7 /* FitnessApp/Companion/PersonalityTone.swift */,
+				9A7B95EF999E7C179F432B48 /* FitnessApp/Components/ActivityRingsView.swift */,
+				FB884DE8913222451DFAFA60 /* FitnessApp/Components/BackgroundGradientMesh.swift */,
+				95A3714687AB40FD3D29667B /* FitnessApp/Components/EnergyOrbView.swift */,
+				D074ED5E257AEFCDD4C06CB5 /* FitnessApp/Components/FloatingTabBar.swift */,
+				9E6D9E320F5E4902DB810DF5 /* FitnessApp/Components/GlassCardModifier.swift */,
+				E2B08B2F89750A421E09E1AD /* FitnessApp/Components/LavaEffectView.swift */,
+				38623A51EA12377B381C3911 /* FitnessApp/Components/LiquidWaveCanvas.swift */,
+				D9BD938AE36EE49A88285E60 /* FitnessApp/Components/ParticleBurstView.swift */,
+				447EE0DF258CB32CA03C0606 /* FitnessApp/Features/Dashboard/DashboardView.swift */,
+				CE608321D1555F055FB3D6EF /* FitnessApp/Features/Dashboard/TodayTimelineFeed.swift */,
+				28B972598EAE6F4F7C586BFD /* FitnessApp/Features/Hydration/FullBodyHydrationView.swift */,
+				213209B8D0B74589A41A2C1C /* FitnessApp/Features/Hydration/HydrationTrackerView.swift */,
+				BDFE60C29279DD5C7157AAD7 /* FitnessApp/Features/Hydration/TiltResponsiveWaterView.swift */,
+				74A8277FC6CADE8A9AC683FC /* FitnessApp/Features/Muscles/BodyMapView.swift */,
+				F66FBCFEB1B1E200114EF034 /* FitnessApp/Features/Muscles/MuscleDetailView.swift */,
+				45A392A7731322DB3A9CFDC4 /* FitnessApp/Features/Muscles/MuscleExplorerView.swift */,
+				CE20A218859C4BACD55B5DF3 /* FitnessApp/Features/Muscles/MuscleRecommendationEngine.swift */,
+				3B2F3ADCE9CDBB2F7F2FF3B5 /* FitnessApp/Features/Nutrition/AddMealSheet.swift */,
+				70E93EACB7FA9F4C870FB86E /* FitnessApp/Features/Nutrition/EditMealSheet.swift */,
+				29A29A515DD33AA7C13D71D6 /* FitnessApp/Features/Nutrition/FuelAndStashView.swift */,
+				25B49508E23E5950C00F728D /* FitnessApp/Features/Nutrition/NutritionAnimatedViews.swift */,
+				67EF75775BDA5D4799FB485F /* FitnessApp/Features/Nutrition/NutritionDashboardView.swift */,
+				73D9FB392B22786668D60444 /* FitnessApp/Features/Nutrition/WhatShouldIEatNowCard.swift */,
+				1D405D48538DC547BC962975 /* FitnessApp/Features/Settings/AccountProfileSheet.swift */,
+				466206DDF5EAFA62C5265F01 /* FitnessApp/Features/Settings/DeveloperDebugView.swift */,
+				C9D712A0DA112632DA88F875 /* FitnessApp/Features/Settings/OnboardingAndSettingsView.swift */,
+				BE22A69464A8978BF07D5084 /* FitnessApp/Features/Settings/WhatTheAppStoresView.swift */,
+				F0AD20868D6C4B9C9D937AE8 /* FitnessApp/Features/Supplies/AddPantryItemSheet.swift */,
+				AC307D2AB347212FB0B83DBF /* FitnessApp/Features/Supplies/PantryItemRowView.swift */,
+				BD51E106B9401AE03D3CD5A0 /* FitnessApp/Features/Supplies/PantryShoppingListView.swift */,
+				46B63194BB9192E73D1039DE /* FitnessApp/Features/Supplies/SuppliesDashboardView.swift */,
+				7E62BB6E1639103794879125 /* FitnessApp/Features/Voice/VoiceHelpSheet.swift */,
+				55FB1BEE590858299D084BB8 /* FitnessApp/Features/Voice/VoiceLoggingSheet.swift */,
+				3207DE31D9F893925DB6365C /* FitnessApp/Features/Workout/ActiveWorkoutView.swift */,
+				F567C38F2574BDD8F70DBC0B /* FitnessApp/Features/Workout/ExercisePickerView.swift */,
+				AC65C0613015067BEF91F1E6 /* FitnessApp/Features/Workout/PlateHelperSheet.swift */,
+				FE850CFF38BC75476523F4B6 /* FitnessApp/Features/Workout/QuickLogWorkoutSheet.swift */,
+				969A4AAE8C5C8C5085ACB692 /* FitnessApp/Features/Workout/SetRowView.swift */,
+				89FD422B692D86CB0A5F4321 /* FitnessApp/Features/Workout/StartLiveWorkoutSheet.swift */,
+				350E4D9B5BE72D84EFB24709 /* FitnessApp/Features/Workout/WorkoutDetailEditSheet.swift */,
+				B8C904D07C16E79502931F7E /* FitnessApp/Features/Workout/WorkoutListView.swift */,
+				3165B06165FC170D1CC6E1B7 /* FitnessApp/Features/Workout/WorkoutMotionComponents.swift */,
+				88445704F4854842497A35F7 /* FitnessApp/Ghost/GhostEmberView.swift */,
+				AA3BA3EFBFB9775F12EC3507 /* FitnessApp/Ghost/GhostEngine.swift */,
+				437EAD066B24D6CFDA7915B6 /* FitnessApp/Ghost/GhostEngineTests.swift */,
+				52C43963D3757626E5F83E38 /* FitnessApp/Ghost/GhostModels.swift */,
+				9CD6472160FF59F95D4EAA5D /* FitnessApp/Ghost/GhostRaceBarView.swift */,
+				FC19435A407A253C388755BF /* FitnessApp/Ghost/GhostTrendCardView.swift */,
+				1E01C2EF79346D792FADC763 /* FitnessApp/Models/CoreModels.swift */,
+				E925344EF49E2F679F1E5C70 /* FitnessApp/Models/ExerciseCatalog.swift */,
+				A38E6A3AACF7F95BAF9B09BB /* FitnessApp/Models/ExerciseLog.swift */,
+				A6EA5E00D3CDD4D72435755D /* FitnessApp/Models/MuscleGroup.swift */,
+				F3CB579798A32D7918840572 /* FitnessApp/Models/SharedActivityAttributes.swift */,
+				5564ECB04545B3CC640A7321 /* FitnessApp/Models/SupplyItem.swift */,
+				AB7B288308B384AF51A0ABF7 /* FitnessApp/Models/UserProfile.swift */,
+				D5D786BBEB1E9E6B2B83F69F /* FitnessApp/Models/WorkoutSession.swift */,
+				78FC08D05D3239CAAAAC7E84 /* FitnessApp/Services/ActivityCoordinator.swift */,
+				80479C479F7A5B19032FFE02 /* FitnessApp/Services/AppFeedbackService.swift */,
+				376937CACD1385F7289BFB1C /* FitnessApp/Services/HapticFeedbackManager.swift */,
+				BBD180E43DC3EBCE05D99381 /* FitnessApp/Services/HydrationLearningService.swift */,
+				5BCFD249ECB017CB20DC2830 /* FitnessApp/Services/HydrationSyncService.swift */,
+				BCD1DDBE0204710D11AE96F3 /* FitnessApp/Services/MotionManager.swift */,
+				D90E7F168962F9BA0546D270 /* FitnessApp/Services/NotificationManager.swift */,
+				080F10342D17E7FE5D93B5CF /* FitnessApp/Services/PantryChefService.swift */,
+				F966CC13C27FACFAF306FBA9 /* FitnessApp/Services/PantryNLPParser.swift */,
+				426D3589D734E281BF5CD344 /* FitnessApp/Services/VoiceCommandParser.swift */,
+				12222B1343FEAA8E767351E9 /* FitnessApp/Services/VoiceLoggingService.swift */,
+				E63B9FB1E00BDF8593F1C63C /* FitnessApp/Theme/Theme.swift */,
+				051DB91894988D524E2860E1 /* FitnessWidgets/AppIntents/FitnessAppIntents.swift */,
+				30355F578535437FD0DCC3AB /* FitnessWidgets/FitnessWidgetsBundle.swift */,
+				A02975BEB1E7A42941CBE36E /* FitnessWidgets/QuickLogWidget.swift */,
+				5E3D547579C9E10CA2BF968A /* FitnessWidgets/Views/LavaWaveIslandView.swift */,
+				E81DE0B9301F7FA4015C00CC /* FitnessWidgets/WaterActivityWidget.swift */,
+				737DA5EF355C122AC1993D6C /* FitnessWidgets/WorkoutActivityWidget.swift */,
+				9788A1872451B15183194D45 /* FitnessApp/Assets.xcassets */,
+				B88D7E26791946AEFDCC8BB7 /* Products */,
+				F517E71A30C0B16500D30F73 /* Recovered References */,
+			);
+			sourceTree = "<group>";
+		};
+		B88D7E26791946AEFDCC8BB7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5141EFFF35ACD6C51F274E4D /* FitnessApp.app */,
+				7A78D2F581C9E4C727F3F88A /* FitnessWidgets.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F517E71A30C0B16500D30F73 /* Recovered References */ = {
+			isa = PBXGroup;
+			children = (
+				F0B0E8F8C1A2B3C4D5E6F7A8 /* FitnessApp/Auth/AuthProvider.swift */,
+				F1C1D2E3F4A5B6C7D8E9F0A1 /* FitnessApp/Auth/AuthService.swift */,
+				F2D3E4F5A6B7C8D9E0F1A2B3 /* FitnessApp/Auth/AuthViews.swift */,
+				F3E4F5A6B7C8D9E0F1A2B3C4 /* FitnessApp/Auth/SupabaseAuthProvider.swift */,
+				F4A5B6C7D8E9F0A1B2C3D4E5 /* FitnessApp/Sync/SyncModels.swift */,
+				F5B6C7D8E9F0A1B2C3D4E5F6 /* FitnessApp/Sync/SyncService.swift */,
+			);
+			name = "Recovered References";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0A524F90C7CF79097A3AA82A /* FitnessWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B0DB74CC96A3A6A2F55CC66B /* Build configuration list for PBXNativeTarget "FitnessWidgets" */;
+			buildPhases = (
+				F6CA53C10D476A8EA91EF8DE /* Sources */,
+				0A4FD807180828522A139DCF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FitnessWidgets;
+			productName = FitnessWidgets;
+			productReference = 7A78D2F581C9E4C727F3F88A /* FitnessWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		147982BEBBBCF1EA792C8730 /* FitnessApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 94CF95064F0B2CB934AF2EA1 /* Build configuration list for PBXNativeTarget "FitnessApp" */;
+			buildPhases = (
+				C8E861EA493B65F76FEADB32 /* Sources */,
+				71D5C8DD194F113FA882DF73 /* Resources */,
+				98F021D86614739C2655213A /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3CA135995A75A5945B5AE641 /* PBXTargetDependency */,
+			);
+			name = FitnessApp;
+			productName = FitnessApp;
+			productReference = 5141EFFF35ACD6C51F274E4D /* FitnessApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1781F676DEDF5767F3243DB0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					0A524F90C7CF79097A3AA82A = {
+						CreatedOnToolsVersion = 15.0;
+						DevelopmentTeam = C28DDTX8UL;
+						ProvisioningStyle = Automatic;
+					};
+					147982BEBBBCF1EA792C8730 = {
+						CreatedOnToolsVersion = 15.0;
+						DevelopmentTeam = C28DDTX8UL;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 9B7A4A2B574091F58331C211 /* Build configuration list for PBXProject "FitnessApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 0A85897F1A32FE9B91C081CD;
+			packageReferences = (
+				F517E71B30C0B1AE00D30F73 /* XCRemoteSwiftPackageReference "supabase-swift" */,
+			);
+			productRefGroup = B88D7E26791946AEFDCC8BB7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				147982BEBBBCF1EA792C8730 /* FitnessApp */,
+				0A524F90C7CF79097A3AA82A /* FitnessWidgets */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0A4FD807180828522A139DCF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		71D5C8DD194F113FA882DF73 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				95F893ABF8DE2704294E63B9 /* FitnessApp/Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C8E861EA493B65F76FEADB32 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FE36499BF47DDDCC661138C2 /* FitnessApp/App/FitnessApp.swift in Sources */,
+				598879FC55CDEFE7E5E6C475 /* FitnessApp/App/MainTabView.swift in Sources */,
+				0B2B94120BD00E910C3D136E /* FitnessApp/Companion/EmberCompanionSheet.swift in Sources */,
+				F9B0B6EFD21EB7E0964A5DDF /* FitnessApp/Companion/EmberIslandShowcaseView.swift in Sources */,
+				7FBA39B7758989F59A1D01E2 /* FitnessApp/Companion/EmberLabView.swift in Sources */,
+				1DA66DEB322090F430F4CBF5 /* FitnessApp/Companion/EmberModel.swift in Sources */,
+				FAF8623A8B7CF323E230AAED /* FitnessApp/Companion/EmberReactionService.swift in Sources */,
+				3C4B3EAA3A3710E46D50EA23 /* FitnessApp/Companion/EmberView.swift in Sources */,
+				6623D5ACDB214C7A49CF2B9A /* FitnessApp/Companion/EmberWeeklyFeelingCard.swift in Sources */,
+				3FAC51873FF79430BE488D8A /* FitnessApp/Companion/PersonalityTone.swift in Sources */,
+				0336EDF0133FB2EE35D8C09F /* FitnessApp/Components/ActivityRingsView.swift in Sources */,
+				215A2F98D1B4C4E3E2D34233 /* FitnessApp/Components/BackgroundGradientMesh.swift in Sources */,
+				78EF47A2337E4E493BC56EE8 /* FitnessApp/Components/EnergyOrbView.swift in Sources */,
+				D4EC8AAC461C536830AC2755 /* FitnessApp/Components/FloatingTabBar.swift in Sources */,
+				F06E15F18FF1D817C57C1583 /* FitnessApp/Components/GlassCardModifier.swift in Sources */,
+				2D0EF0245AC2D635F17EFF52 /* FitnessApp/Components/LavaEffectView.swift in Sources */,
+				C24C90631FF13FF36E002766 /* FitnessApp/Components/LiquidWaveCanvas.swift in Sources */,
+				0CAB3D0AE481CCF5773669C4 /* FitnessApp/Components/ParticleBurstView.swift in Sources */,
+				A03ABCDC07437221EB2A9A22 /* FitnessApp/Features/Dashboard/DashboardView.swift in Sources */,
+				7EE5E8189265A2CFBDA0F8A7 /* FitnessApp/Features/Dashboard/TodayTimelineFeed.swift in Sources */,
+				F6163DC1040A7385FE846C57 /* FitnessApp/Features/Hydration/FullBodyHydrationView.swift in Sources */,
+				0B0166FE151A3AA95684B3D6 /* FitnessApp/Features/Hydration/HydrationTrackerView.swift in Sources */,
+				9FC86EE7B4E6DEE7C71021FF /* FitnessApp/Features/Hydration/TiltResponsiveWaterView.swift in Sources */,
+				5114E3DF79F589C1171625BA /* FitnessApp/Features/Muscles/BodyMapView.swift in Sources */,
+				AFF6763B32A73783DC549B2F /* FitnessApp/Features/Muscles/MuscleDetailView.swift in Sources */,
+				4FB7D8A355E21EFFF749B82E /* FitnessApp/Features/Muscles/MuscleExplorerView.swift in Sources */,
+				59E2CE6A2F101E7596E3C66F /* FitnessApp/Features/Muscles/MuscleRecommendationEngine.swift in Sources */,
+				F28316151AF509CB4898567F /* FitnessApp/Features/Nutrition/AddMealSheet.swift in Sources */,
+				E19E5CA2E9A29102A36ACA00 /* FitnessApp/Features/Nutrition/EditMealSheet.swift in Sources */,
+				0D3289EA8B9F61B652119E4D /* FitnessApp/Features/Nutrition/FuelAndStashView.swift in Sources */,
+				F308DA5D2534D317EFC3C91E /* FitnessApp/Features/Nutrition/NutritionAnimatedViews.swift in Sources */,
+				D283696776AF4908C0C21CDB /* FitnessApp/Features/Nutrition/NutritionDashboardView.swift in Sources */,
+				4CC8AAF5D640D6F03FC6747B /* FitnessApp/Features/Nutrition/WhatShouldIEatNowCard.swift in Sources */,
+				0E95E83EF902AF79BBDED216 /* FitnessApp/Features/Settings/AccountProfileSheet.swift in Sources */,
+				B40D409B3A8240E1AD204908 /* FitnessApp/Features/Settings/DeveloperDebugView.swift in Sources */,
+				C09D5F78ECB79C3C5F5DEDA2 /* FitnessApp/Features/Settings/OnboardingAndSettingsView.swift in Sources */,
+				9998ADAD3418272861141304 /* FitnessApp/Features/Settings/WhatTheAppStoresView.swift in Sources */,
+				C50D9C9A8C1AEEA2759386B0 /* FitnessApp/Features/Supplies/AddPantryItemSheet.swift in Sources */,
+				ADFB77DFC495309F82039300 /* FitnessApp/Features/Supplies/PantryItemRowView.swift in Sources */,
+				5C9175CB6CDA01807E383736 /* FitnessApp/Features/Supplies/PantryShoppingListView.swift in Sources */,
+				9ECB8E09D573C00A133E56C5 /* FitnessApp/Features/Supplies/SuppliesDashboardView.swift in Sources */,
+				548F813E2A6EF1E1145578D4 /* FitnessApp/Features/Voice/VoiceHelpSheet.swift in Sources */,
+				B8A84586DF2118186F2F0C70 /* FitnessApp/Features/Voice/VoiceLoggingSheet.swift in Sources */,
+				14EF3F5B357A35D32A92C0AE /* FitnessApp/Features/Workout/ActiveWorkoutView.swift in Sources */,
+				1841A1489C5308A59DF6AAD4 /* FitnessApp/Features/Workout/ExercisePickerView.swift in Sources */,
+				F53CAA0A67BB9831B8FCF6F0 /* FitnessApp/Features/Workout/PlateHelperSheet.swift in Sources */,
+				4700273DA3B09B5BC4D64630 /* FitnessApp/Features/Workout/QuickLogWorkoutSheet.swift in Sources */,
+				9C441FCEBDB90E9D2D0EEA5A /* FitnessApp/Features/Workout/SetRowView.swift in Sources */,
+				C65AC357DA68937CCC3D3435 /* FitnessApp/Features/Workout/StartLiveWorkoutSheet.swift in Sources */,
+				50DC415A017AD7A37A9BFFFA /* FitnessApp/Features/Workout/WorkoutDetailEditSheet.swift in Sources */,
+				BA2D47A6F45470BE00A161DD /* FitnessApp/Features/Workout/WorkoutListView.swift in Sources */,
+				3A5F05BD3B43F55E2C2CD058 /* FitnessApp/Features/Workout/WorkoutMotionComponents.swift in Sources */,
+				57835B455ECD88FF35B26270 /* FitnessApp/Ghost/GhostEmberView.swift in Sources */,
+				F09E8B1EAEF5889607FD4E41 /* FitnessApp/Ghost/GhostEngine.swift in Sources */,
+				16D477A877F99AAE73C5DBED /* FitnessApp/Ghost/GhostEngineTests.swift in Sources */,
+				D386C64C9CCB9131DAD60C52 /* FitnessApp/Ghost/GhostModels.swift in Sources */,
+				BD3451133F5B7C61EB77DB4A /* FitnessApp/Ghost/GhostRaceBarView.swift in Sources */,
+				70CF64DC1194106D37DED7AB /* FitnessApp/Ghost/GhostTrendCardView.swift in Sources */,
+				69D2E3826757D15E618ADA0A /* FitnessApp/Models/CoreModels.swift in Sources */,
+				CF9F3B15A2612ECADC7DD7AE /* FitnessApp/Models/ExerciseCatalog.swift in Sources */,
+				1526A733D0DB9E27739243ED /* FitnessApp/Models/ExerciseLog.swift in Sources */,
+				0E30A11C15B5AC4A4C88B348 /* FitnessApp/Models/MuscleGroup.swift in Sources */,
+				54F83A3E31CAAA486C64194F /* FitnessApp/Models/SharedActivityAttributes.swift in Sources */,
+				3F1A4FAACC67BD09382617B1 /* FitnessApp/Models/SupplyItem.swift in Sources */,
+				CA21E2167DEADECBAAD8EDDC /* FitnessApp/Models/UserProfile.swift in Sources */,
+				6101023F0F2132090FEF76FB /* FitnessApp/Models/WorkoutSession.swift in Sources */,
+				C0CBDFAE932FC1C78D224D48 /* FitnessApp/Services/ActivityCoordinator.swift in Sources */,
+				FE9074BEC80F186612C993C9 /* FitnessApp/Services/AppFeedbackService.swift in Sources */,
+				9EBEDF77335CC2A2CC8AB877 /* FitnessApp/Services/HapticFeedbackManager.swift in Sources */,
+				4A0B7B3997603163D007638A /* FitnessApp/Services/HydrationLearningService.swift in Sources */,
+				710AE537F292A41BC97DCB91 /* FitnessApp/Services/HydrationSyncService.swift in Sources */,
+				864F5938DD71CC7D4D881295 /* FitnessApp/Services/MotionManager.swift in Sources */,
+				901F04E7304A1550F7D04D23 /* FitnessApp/Services/NotificationManager.swift in Sources */,
+				686E0FE2260A1BB63B79B7C4 /* FitnessApp/Services/PantryChefService.swift in Sources */,
+				577B10D7DBFD267CF50D8D67 /* FitnessApp/Services/PantryNLPParser.swift in Sources */,
+				6748989862D9093D80EE0083 /* FitnessApp/Services/VoiceCommandParser.swift in Sources */,
+				7140BCF6A3B64460EDA82B58 /* FitnessApp/Services/VoiceLoggingService.swift in Sources */,
+				21F7863CEC3E339B1D69E9FE /* FitnessApp/Theme/Theme.swift in Sources */,
+				C7C9F18D05E025A9247852EC /* FitnessWidgets/AppIntents/FitnessAppIntents.swift in Sources */,
+				208CD1BC4A33483F9EEF5342 /* FitnessApp/Auth/AuthProvider.swift in Sources */,
+				4AB3C1DF67804507AEB41EF8 /* FitnessApp/Auth/AuthService.swift in Sources */,
+				E45BFDEC375F471789BE774B /* FitnessApp/Auth/AuthViews.swift in Sources */,
+				71345AB5EC084C5EB66F180A /* FitnessApp/Auth/SupabaseAuthProvider.swift in Sources */,
+				D1304EDBCE604228B51B4804 /* FitnessApp/Sync/SyncModels.swift in Sources */,
+				EFCB24119CC04D259FE39D09 /* FitnessApp/Sync/SyncService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F6CA53C10D476A8EA91EF8DE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1C10525D9F78A40A5C97176A /* FitnessApp/Models/SharedActivityAttributes.swift in Sources */,
+				30DC3AE92EC5C3D4DD10EC5D /* FitnessWidgets/AppIntents/FitnessAppIntents.swift in Sources */,
+				99C1599098370697D3AA8A7F /* FitnessWidgets/FitnessWidgetsBundle.swift in Sources */,
+				64D6899B3D1EB24A8805DA62 /* FitnessWidgets/QuickLogWidget.swift in Sources */,
+				C786AE582D9CB336E87E8409 /* FitnessWidgets/Views/LavaWaveIslandView.swift in Sources */,
+				06054355DA443DA4C7C654AC /* FitnessWidgets/WaterActivityWidget.swift in Sources */,
+				EBA2F3BBBE1793D24185B477 /* FitnessWidgets/WorkoutActivityWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3CA135995A75A5945B5AE641 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0A524F90C7CF79097A3AA82A /* FitnessWidgets */;
+			targetProxy = EAC7B1D8DB66779087C587D3 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		4CDFD34D112CC3DB07D4CD24 /* Development */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = C28DDTX8UL;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FitnessWidgets/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bhuvan.fitness.app.widgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Development;
+		};
+		6FD51FE8A48050B44AFCCF21 /* Development */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = C28DDTX8UL;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FitnessApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bhuvan.fitness.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Development;
+		};
+		720053A8D23AE1812A418094 /* Development */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ENABLE_PREVIEWS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Development;
+		};
+		935AC6FFCB996012ECD3A455 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		A2D8745221315D1B1B7FB4DF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = C28DDTX8UL;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FitnessWidgets/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bhuvan.fitness.app.widgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		B2F784F5305FC92A81050698 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = C28DDTX8UL;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FitnessApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bhuvan.fitness.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		94CF95064F0B2CB934AF2EA1 /* Build configuration list for PBXNativeTarget "FitnessApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6FD51FE8A48050B44AFCCF21 /* Development */,
+				B2F784F5305FC92A81050698 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9B7A4A2B574091F58331C211 /* Build configuration list for PBXProject "FitnessApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				720053A8D23AE1812A418094 /* Development */,
+				935AC6FFCB996012ECD3A455 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B0DB74CC96A3A6A2F55CC66B /* Build configuration list for PBXNativeTarget "FitnessWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4CDFD34D112CC3DB07D4CD24 /* Development */,
+				A2D8745221315D1B1B7FB4DF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		F517E71B30C0B1AE00D30F73 /* XCRemoteSwiftPackageReference "supabase-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/supabase/supabase-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.5.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+	};
+	rootObject = 1781F676DEDF5767F3243DB0 /* Project object */;
+}

@@ -1,0 +1,4 @@
+module FitnessApp {
+header "FitnessApp-Swift.h"
+export *
+}

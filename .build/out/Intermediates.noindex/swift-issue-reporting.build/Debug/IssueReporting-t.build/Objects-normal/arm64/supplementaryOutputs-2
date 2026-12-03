@@ -1,0 +1,23 @@
+{
+  "/Users/bhuvanbhandari/Downloads/fitness/.build/checkouts/swift-issue-reporting/Sources/IssueReporting/Internal/Deprecations.swift" : {
+    "const-values" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/swift-issue-reporting.build/Debug/IssueReporting-t.build/Objects-normal/arm64/Deprecations.swiftconstvalues",
+    "dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/swift-issue-reporting.build/Debug/IssueReporting-t.build/Objects-normal/arm64/Deprecations.d",
+    "diagnostics" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/swift-issue-reporting.build/Debug/IssueReporting-t.build/Objects-normal/arm64/Deprecations.dia",
+    "object" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/swift-issue-reporting.build/Debug/IssueReporting-t.build/Objects-normal/arm64/Deprecations.o",
+    "swift-dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/swift-issue-reporting.build/Debug/IssueReporting-t.build/Objects-normal/arm64/Deprecations.swiftdeps"
+  },
+  "/Users/bhuvanbhandari/Downloads/fitness/.build/checkouts/swift-issue-reporting/Sources/IssueReporting/Internal/FailureObserver.swift" : {
+    "const-values" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/swift-issue-reporting.build/Debug/IssueReporting-t.build/Objects-normal/arm64/FailureObserver.swiftconstvalues",
+    "dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/swift-issue-reporting.build/Debug/IssueReporting-t.build/Objects-normal/arm64/FailureObserver.d",
+    "diagnostics" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/swift-issue-reporting.build/Debug/IssueReporting-t.build/Objects-normal/arm64/FailureObserver.dia",
+    "object" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/swift-issue-reporting.build/Debug/IssueReporting-t.build/Objects-normal/arm64/FailureObserver.o",
+    "swift-dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/swift-issue-reporting.build/Debug/IssueReporting-t.build/Objects-normal/arm64/FailureObserver.swiftdeps"
+  },
+  "/Users/bhuvanbhandari/Downloads/fitness/.build/checkouts/swift-issue-reporting/Sources/IssueReporting/Internal/LockIsolated.swift" : {
+    "const-values" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/swift-issue-reporting.build/Debug/IssueReporting-t.build/Objects-normal/arm64/LockIsolated.swiftconstvalues",
+    "dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/swift-issue-reporting.build/Debug/IssueReporting-t.build/Objects-normal/arm64/LockIsolated.d",
+    "diagnostics" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/swift-issue-reporting.build/Debug/IssueReporting-t.build/Objects-normal/arm64/LockIsolated.dia",
+    "object" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/swift-issue-reporting.build/Debug/IssueReporting-t.build/Objects-normal/arm64/LockIsolated.o",
+    "swift-dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/swift-issue-reporting.build/Debug/IssueReporting-t.build/Objects-normal/arm64/LockIsolated.swiftdeps"
+  }
+}

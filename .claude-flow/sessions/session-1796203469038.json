@@ -1,0 +1,15 @@
+{
+  "id": "session-1796203469038",
+  "startedAt": "2026-12-02T09:24:29.038Z",
+  "cwd": "/Users/bhuvanbhandari/Downloads/fitness",
+  "context": {},
+  "metrics": {
+    "edits": 61,
+    "commands": 0,
+    "tasks": 0,
+    "errors": 0
+  },
+  "restoredAt": "2026-12-02T10:33:41.100Z",
+  "endedAt": "2026-12-02T18:28:41.793Z",
+  "duration": 32652758
+}

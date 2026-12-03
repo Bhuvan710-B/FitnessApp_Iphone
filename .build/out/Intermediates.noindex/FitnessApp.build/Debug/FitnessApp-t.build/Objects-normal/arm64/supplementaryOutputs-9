@@ -1,0 +1,58 @@
+{
+  "/Users/bhuvanbhandari/Downloads/fitness/FitnessApp/Services/ActivityCoordinator.swift" : {
+    "const-values" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/ActivityCoordinator.swiftconstvalues",
+    "dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/ActivityCoordinator.d",
+    "diagnostics" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/ActivityCoordinator.dia",
+    "object" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/ActivityCoordinator.o",
+    "swift-dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/ActivityCoordinator.swiftdeps"
+  },
+  "/Users/bhuvanbhandari/Downloads/fitness/FitnessApp/Services/AppFeedbackService.swift" : {
+    "const-values" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/AppFeedbackService.swiftconstvalues",
+    "dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/AppFeedbackService.d",
+    "diagnostics" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/AppFeedbackService.dia",
+    "object" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/AppFeedbackService.o",
+    "swift-dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/AppFeedbackService.swiftdeps"
+  },
+  "/Users/bhuvanbhandari/Downloads/fitness/FitnessApp/Services/HapticFeedbackManager.swift" : {
+    "const-values" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/HapticFeedbackManager.swiftconstvalues",
+    "dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/HapticFeedbackManager.d",
+    "diagnostics" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/HapticFeedbackManager.dia",
+    "object" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/HapticFeedbackManager.o",
+    "swift-dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/HapticFeedbackManager.swiftdeps"
+  },
+  "/Users/bhuvanbhandari/Downloads/fitness/FitnessApp/Services/HealthKitService.swift" : {
+    "const-values" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/HealthKitService.swiftconstvalues",
+    "dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/HealthKitService.d",
+    "diagnostics" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/HealthKitService.dia",
+    "object" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/HealthKitService.o",
+    "swift-dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/HealthKitService.swiftdeps"
+  },
+  "/Users/bhuvanbhandari/Downloads/fitness/FitnessApp/Services/HydrationLearningService.swift" : {
+    "const-values" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/HydrationLearningService.swiftconstvalues",
+    "dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/HydrationLearningService.d",
+    "diagnostics" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/HydrationLearningService.dia",
+    "object" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/HydrationLearningService.o",
+    "swift-dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/HydrationLearningService.swiftdeps"
+  },
+  "/Users/bhuvanbhandari/Downloads/fitness/FitnessApp/Services/HydrationSyncService.swift" : {
+    "const-values" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/HydrationSyncService.swiftconstvalues",
+    "dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/HydrationSyncService.d",
+    "diagnostics" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/HydrationSyncService.dia",
+    "object" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/HydrationSyncService.o",
+    "swift-dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/HydrationSyncService.swiftdeps"
+  },
+  "/Users/bhuvanbhandari/Downloads/fitness/FitnessApp/Services/MotionManager.swift" : {
+    "const-values" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/MotionManager.swiftconstvalues",
+    "dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/MotionManager.d",
+    "diagnostics" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/MotionManager.dia",
+    "object" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/MotionManager.o",
+    "swift-dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/MotionManager.swiftdeps"
+  },
+  "/Users/bhuvanbhandari/Downloads/fitness/FitnessApp/Services/NotificationManager.swift" : {
+    "const-values" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/NotificationManager.swiftconstvalues",
+    "dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/NotificationManager.d",
+    "diagnostics" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/NotificationManager.dia",
+    "object" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/NotificationManager.o",
+    "swift-dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/NotificationManager.swiftdeps"
+  }
+}

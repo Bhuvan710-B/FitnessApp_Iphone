@@ -1,0 +1,65 @@
+{
+  "/Users/bhuvanbhandari/Downloads/fitness/FitnessApp/Companion/EmberModel.swift" : {
+    "const-values" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/EmberModel.swiftconstvalues",
+    "dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/EmberModel.d",
+    "diagnostics" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/EmberModel.dia",
+    "object" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/EmberModel.o",
+    "swift-dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/EmberModel.swiftdeps"
+  },
+  "/Users/bhuvanbhandari/Downloads/fitness/FitnessApp/Companion/EmberReactionService.swift" : {
+    "const-values" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/EmberReactionService.swiftconstvalues",
+    "dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/EmberReactionService.d",
+    "diagnostics" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/EmberReactionService.dia",
+    "object" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/EmberReactionService.o",
+    "swift-dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/EmberReactionService.swiftdeps"
+  },
+  "/Users/bhuvanbhandari/Downloads/fitness/FitnessApp/Companion/EmberView.swift" : {
+    "const-values" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/EmberView.swiftconstvalues",
+    "dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/EmberView.d",
+    "diagnostics" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/EmberView.dia",
+    "object" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/EmberView.o",
+    "swift-dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/EmberView.swiftdeps"
+  },
+  "/Users/bhuvanbhandari/Downloads/fitness/FitnessApp/Companion/EmberWeeklyFeelingCard.swift" : {
+    "const-values" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/EmberWeeklyFeelingCard.swiftconstvalues",
+    "dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/EmberWeeklyFeelingCard.d",
+    "diagnostics" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/EmberWeeklyFeelingCard.dia",
+    "object" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/EmberWeeklyFeelingCard.o",
+    "swift-dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/EmberWeeklyFeelingCard.swiftdeps"
+  },
+  "/Users/bhuvanbhandari/Downloads/fitness/FitnessApp/Companion/PersonalityTone.swift" : {
+    "const-values" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/PersonalityTone.swiftconstvalues",
+    "dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/PersonalityTone.d",
+    "diagnostics" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/PersonalityTone.dia",
+    "object" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/PersonalityTone.o",
+    "swift-dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/PersonalityTone.swiftdeps"
+  },
+  "/Users/bhuvanbhandari/Downloads/fitness/FitnessApp/Components/ActivityRingsView.swift" : {
+    "const-values" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/ActivityRingsView.swiftconstvalues",
+    "dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/ActivityRingsView.d",
+    "diagnostics" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/ActivityRingsView.dia",
+    "object" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/ActivityRingsView.o",
+    "swift-dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/ActivityRingsView.swiftdeps"
+  },
+  "/Users/bhuvanbhandari/Downloads/fitness/FitnessApp/Components/BackgroundGradientMesh.swift" : {
+    "const-values" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/BackgroundGradientMesh.swiftconstvalues",
+    "dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/BackgroundGradientMesh.d",
+    "diagnostics" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/BackgroundGradientMesh.dia",
+    "object" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/BackgroundGradientMesh.o",
+    "swift-dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/BackgroundGradientMesh.swiftdeps"
+  },
+  "/Users/bhuvanbhandari/Downloads/fitness/FitnessApp/Components/EnergyOrbView.swift" : {
+    "const-values" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/EnergyOrbView.swiftconstvalues",
+    "dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/EnergyOrbView.d",
+    "diagnostics" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/EnergyOrbView.dia",
+    "object" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/EnergyOrbView.o",
+    "swift-dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/EnergyOrbView.swiftdeps"
+  },
+  "/Users/bhuvanbhandari/Downloads/fitness/FitnessApp/Components/FloatingTabBar.swift" : {
+    "const-values" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/FloatingTabBar.swiftconstvalues",
+    "dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/FloatingTabBar.d",
+    "diagnostics" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/FloatingTabBar.dia",
+    "object" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/FloatingTabBar.o",
+    "swift-dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/FloatingTabBar.swiftdeps"
+  }
+}

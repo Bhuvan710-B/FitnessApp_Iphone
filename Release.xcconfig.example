@@ -1,0 +1,5 @@
+// Release.xcconfig.example - Template for Supabase Configuration
+// Copy to Release.xcconfig and fill in your values
+
+SUPABASE_URL = https://YOUR_PROD_PROJECT_ID.supabase.co
+SUPABASE_ANON_KEY = YOUR_PROD_ANON_KEY_HERE

@@ -1,0 +1,7 @@
+
+# Supabase configuration (contains secrets)
+*.xcconfig
+!*.xcconfig.example
+
+# Supabase local development
+.supabase/

@@ -1,0 +1,65 @@
+{
+  "/Users/bhuvanbhandari/Downloads/fitness/FitnessApp/Features/Nutrition/WhatShouldIEatNowCard.swift" : {
+    "const-values" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/WhatShouldIEatNowCard.swiftconstvalues",
+    "dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/WhatShouldIEatNowCard.d",
+    "diagnostics" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/WhatShouldIEatNowCard.dia",
+    "object" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/WhatShouldIEatNowCard.o",
+    "swift-dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/WhatShouldIEatNowCard.swiftdeps"
+  },
+  "/Users/bhuvanbhandari/Downloads/fitness/FitnessApp/Features/Settings/AccountProfileSheet.swift" : {
+    "const-values" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/AccountProfileSheet.swiftconstvalues",
+    "dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/AccountProfileSheet.d",
+    "diagnostics" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/AccountProfileSheet.dia",
+    "object" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/AccountProfileSheet.o",
+    "swift-dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/AccountProfileSheet.swiftdeps"
+  },
+  "/Users/bhuvanbhandari/Downloads/fitness/FitnessApp/Features/Settings/DeveloperDebugView.swift" : {
+    "const-values" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/DeveloperDebugView.swiftconstvalues",
+    "dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/DeveloperDebugView.d",
+    "diagnostics" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/DeveloperDebugView.dia",
+    "object" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/DeveloperDebugView.o",
+    "swift-dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/DeveloperDebugView.swiftdeps"
+  },
+  "/Users/bhuvanbhandari/Downloads/fitness/FitnessApp/Features/Settings/OnboardingAndSettingsView.swift" : {
+    "const-values" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/OnboardingAndSettingsView.swiftconstvalues",
+    "dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/OnboardingAndSettingsView.d",
+    "diagnostics" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/OnboardingAndSettingsView.dia",
+    "object" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/OnboardingAndSettingsView.o",
+    "swift-dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/OnboardingAndSettingsView.swiftdeps"
+  },
+  "/Users/bhuvanbhandari/Downloads/fitness/FitnessApp/Features/Settings/WhatTheAppStoresView.swift" : {
+    "const-values" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/WhatTheAppStoresView.swiftconstvalues",
+    "dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/WhatTheAppStoresView.d",
+    "diagnostics" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/WhatTheAppStoresView.dia",
+    "object" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/WhatTheAppStoresView.o",
+    "swift-dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/WhatTheAppStoresView.swiftdeps"
+  },
+  "/Users/bhuvanbhandari/Downloads/fitness/FitnessApp/Features/Supplies/AddPantryItemSheet.swift" : {
+    "const-values" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/AddPantryItemSheet.swiftconstvalues",
+    "dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/AddPantryItemSheet.d",
+    "diagnostics" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/AddPantryItemSheet.dia",
+    "object" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/AddPantryItemSheet.o",
+    "swift-dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/AddPantryItemSheet.swiftdeps"
+  },
+  "/Users/bhuvanbhandari/Downloads/fitness/FitnessApp/Features/Supplies/PantryItemRowView.swift" : {
+    "const-values" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/PantryItemRowView.swiftconstvalues",
+    "dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/PantryItemRowView.d",
+    "diagnostics" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/PantryItemRowView.dia",
+    "object" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/PantryItemRowView.o",
+    "swift-dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/PantryItemRowView.swiftdeps"
+  },
+  "/Users/bhuvanbhandari/Downloads/fitness/FitnessApp/Features/Supplies/PantryShoppingListView.swift" : {
+    "const-values" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/PantryShoppingListView.swiftconstvalues",
+    "dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/PantryShoppingListView.d",
+    "diagnostics" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/PantryShoppingListView.dia",
+    "object" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/PantryShoppingListView.o",
+    "swift-dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/PantryShoppingListView.swiftdeps"
+  },
+  "/Users/bhuvanbhandari/Downloads/fitness/FitnessApp/Features/Supplies/SuppliesDashboardView.swift" : {
+    "const-values" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/SuppliesDashboardView.swiftconstvalues",
+    "dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/SuppliesDashboardView.d",
+    "diagnostics" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/SuppliesDashboardView.dia",
+    "object" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/SuppliesDashboardView.o",
+    "swift-dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/SuppliesDashboardView.swiftdeps"
+  }
+}

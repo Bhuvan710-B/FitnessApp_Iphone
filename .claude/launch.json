@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "fitness-pwa",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev", "--prefix", "/Users/bhuvanbhandari/Downloads/fitness-pwa"],
+      "port": 5173
+    }
+  ]
+}

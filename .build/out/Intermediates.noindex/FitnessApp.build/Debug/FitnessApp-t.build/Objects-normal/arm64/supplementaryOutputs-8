@@ -1,0 +1,58 @@
+{
+  "/Users/bhuvanbhandari/Downloads/fitness/FitnessApp/Models/CoreModels.swift" : {
+    "const-values" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/CoreModels.swiftconstvalues",
+    "dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/CoreModels.d",
+    "diagnostics" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/CoreModels.dia",
+    "object" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/CoreModels.o",
+    "swift-dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/CoreModels.swiftdeps"
+  },
+  "/Users/bhuvanbhandari/Downloads/fitness/FitnessApp/Models/ExerciseCatalog.swift" : {
+    "const-values" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/ExerciseCatalog.swiftconstvalues",
+    "dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/ExerciseCatalog.d",
+    "diagnostics" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/ExerciseCatalog.dia",
+    "object" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/ExerciseCatalog.o",
+    "swift-dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/ExerciseCatalog.swiftdeps"
+  },
+  "/Users/bhuvanbhandari/Downloads/fitness/FitnessApp/Models/ExerciseLog.swift" : {
+    "const-values" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/ExerciseLog.swiftconstvalues",
+    "dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/ExerciseLog.d",
+    "diagnostics" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/ExerciseLog.dia",
+    "object" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/ExerciseLog.o",
+    "swift-dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/ExerciseLog.swiftdeps"
+  },
+  "/Users/bhuvanbhandari/Downloads/fitness/FitnessApp/Models/MuscleGroup.swift" : {
+    "const-values" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/MuscleGroup.swiftconstvalues",
+    "dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/MuscleGroup.d",
+    "diagnostics" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/MuscleGroup.dia",
+    "object" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/MuscleGroup.o",
+    "swift-dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/MuscleGroup.swiftdeps"
+  },
+  "/Users/bhuvanbhandari/Downloads/fitness/FitnessApp/Models/SharedActivityAttributes.swift" : {
+    "const-values" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/SharedActivityAttributes.swiftconstvalues",
+    "dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/SharedActivityAttributes.d",
+    "diagnostics" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/SharedActivityAttributes.dia",
+    "object" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/SharedActivityAttributes.o",
+    "swift-dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/SharedActivityAttributes.swiftdeps"
+  },
+  "/Users/bhuvanbhandari/Downloads/fitness/FitnessApp/Models/SupplyItem.swift" : {
+    "const-values" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/SupplyItem.swiftconstvalues",
+    "dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/SupplyItem.d",
+    "diagnostics" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/SupplyItem.dia",
+    "object" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/SupplyItem.o",
+    "swift-dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/SupplyItem.swiftdeps"
+  },
+  "/Users/bhuvanbhandari/Downloads/fitness/FitnessApp/Models/UserProfile.swift" : {
+    "const-values" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/UserProfile.swiftconstvalues",
+    "dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/UserProfile.d",
+    "diagnostics" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/UserProfile.dia",
+    "object" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/UserProfile.o",
+    "swift-dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/UserProfile.swiftdeps"
+  },
+  "/Users/bhuvanbhandari/Downloads/fitness/FitnessApp/Models/WorkoutSession.swift" : {
+    "const-values" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/WorkoutSession.swiftconstvalues",
+    "dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/WorkoutSession.d",
+    "diagnostics" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/WorkoutSession.dia",
+    "object" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/WorkoutSession.o",
+    "swift-dependencies" : "/Users/bhuvanbhandari/Downloads/fitness/.build/out/Intermediates.noindex/FitnessApp.build/Debug/FitnessApp-t.build/Objects-normal/arm64/WorkoutSession.swiftdeps"
+  }
+}
