@@ -25,3 +25,8 @@ xcuserdata/
 
 # Swift
 .swiftpm/xcode/package.xcworkspace/
+.claude/
+.claude-flow/
+.serena/
+.build/
+.DS_Store
